@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disclaimer - Wingoora.xyz Social Entertainment Hub</title>
+    <meta name="description" content="Read the Wingoora.xyz disclaimer. Our platform provides entertainment experiences for users 18 years and older.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel='shortcut icon' type='image/x-icon' href='favicon.ico' />
+    <style>
+        :root {
+            --primary: #8B5FBF; /* Purple */
+            --secondary: #FF6B6B; /* Coral */
+            --accent: #4ECDC4; /* Teal */
+            --dark: #2D1B69; /* Deep Purple */
+            --light: #FFFFFF; /* White */
+            --gray: #F8F9FF; /* Light Blueish */
+            --text-dark: #2D3748; /* Text Dark */
+            --text-light: #718096; /* Text Light */
+            --gradient-primary: linear-gradient(135deg, var(--primary) 0%, var(--dark) 100%);
+            --gradient-secondary: linear-gradient(135deg, var(--secondary) 0%, #FF8E53 100%);
+            --gradient-hero: linear-gradient(135deg, rgba(139, 95, 191, 0.85) 0%, rgba(45, 27, 105, 0.9) 100%);
+            --shadow-sm: 0 4px 12px rgba(139, 95, 191, 0.1);
+            --shadow-md: 0 8px 24px rgba(139, 95, 191, 0.15);
+            --shadow-lg: 0 12px 36px rgba(139, 95, 191, 0.2);
+            --border-radius: 12px;
+            --border-radius-lg: 20px;
+            --border-radius-xl: 30px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            background-color: var(--light);
+            line-height: 1.6;
+            overflow-x: hidden;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        /* Subtle background pattern */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: 
+                radial-gradient(circle at 15% 50%, rgba(139, 95, 191, 0.03) 0%, transparent 25%),
+                radial-gradient(circle at 85% 30%, rgba(78, 205, 196, 0.03) 0%, transparent 25%),
+                radial-gradient(circle at 50% 80%, rgba(255, 107, 107, 0.03) 0%, transparent 25%);
+            background-size: 100% 100%;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Age Disclaimer */
+        .age-disclaimer {
+            background-color: var(--dark);
+            color: var(--light);
+            text-align: center;
+            padding: 10px 0;
+            font-size: 0.85rem;
+        }
+
+        /* Header Styles */
+        header {
+            position: fixed;
+            top: 30px;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(45, 27, 105, 0.95);
+        }
+
+        header.scrolled {
+            top: 0;
+            background-color: rgba(45, 27, 105, 0.95);
+            padding: 12px 0;
+            backdrop-filter: blur(10px);
+        }
+
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            padding: 15px 25px;
+            border-radius: 15px;
+            margin: 0 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+
+        .logo {
+            display: flex;
+            align-items: center;
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--light);
+            text-decoration: none;
+        }
+
+        .logo-img {
+            width: 42px;
+            height: 42px;
+            margin-right: 10px;
+            background: var(--gradient-primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-img i {
+            color: white;
+            font-size: 22px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 32px;
+        }
+
+        .nav-link {
+            color: var(--light);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            position: relative;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .nav-link:hover {
+            color: var(--accent);
+        }
+
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: width 0.3s ease;
+        }
+
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--light);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Page content */
+        .page-content {
+            padding: 150px 0 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-primary);
+            border-radius: 2px;
+        }
+
+        /* Alert styling */
+        .alert {
+            border-radius: var(--border-radius);
+            border: none;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .alert-warning {
+            background: var(--gradient-secondary);
+            color: white;
+            box-shadow: var(--shadow-md);
+        }
+
+        /* Content cards */
+        .content-card {
+            background-color: var(--light);
+            border-radius: var(--border-radius-lg);
+            padding: 2.5rem 2rem;
+            margin-bottom: 30px;
+            box-shadow: var(--shadow-md);
+            transition: all 0.3s ease;
+            height: auto;
+            position: relative;
+        }
+
+        .content-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-primary);
+        }
+
+        .content-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .content-card h3 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px 32px;
+            border-radius: 50px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background: var(--accent);
+            color: var(--light);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 30px rgba(78, 205, 196, 0.4);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--light);
+            border: 2px solid var(--light);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-3px);
+        }
+
+        /* List styling */
+        ul {
+            padding-left: 1.2rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            line-height: 1.6;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .mb-4 {
+            margin-bottom: 1.5rem;
+        }
+
+        .mt-3 {
+            margin-top: 1rem;
+        }
+
+        .small {
+            font-size: 0.875rem;
+        }
+
+        .mx-auto {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: var(--light);
+            padding: 60px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.25rem;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 3px;
+            background: var(--primary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: var(--light);
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        .legal-notice {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        .responsible-entertainment {
+            margin-top: 2rem;
+        }
+
+        .responsible-entertainment h5 {
+            margin-bottom: 1rem;
+            color: var(--text-light);
+        }
+
+        .responsible-logos {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .responsible-logos img {
+            max-height: 30px;
+            border-radius: 5px;
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 968px) {
+            .nav-menu {
+                gap: 20px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .age-disclaimer {
+                font-size: 0.7rem;
+                padding: 8px 0;
+            }
+            
+            header {
+                top: 22px;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .content-card {
+                padding: 1.5rem;
+            }
+            
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            
+            .footer-column h3::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                flex-direction: column;
+                background-color: var(--dark);
+                width: 100%;
+                text-align: center;
+                transition: 0.3s;
+                box-shadow: 0 10px 27px rgba(0, 0, 0, 0.05);
+                padding: 20px 0;
+                gap: 0;
+            }
+
+            .nav-menu.active {
+                left: 0;
+            }
+
+            .nav-menu li {
+                margin: 15px 0;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+            
+            .header-container {
+                flex-direction: row;
+                justify-content: space-between;
+                width: 100%;
+                max-width: 100%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .page-content {
+                 padding: 140px 0 80px;
+            }
+        }
+    </style>
+</head>
+<body ondragstart="return false;" ondrop="return false;">
+    <!-- Age Disclaimer -->
+    <div class="age-disclaimer">
+        <p>Wingoora.xyz is intended for users 18 years and older. All content is provided for entertainment purposes only.</p>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <div class="logo-img">
+                    <i class="fas fa-feather-alt"></i>
+                </div>
+                WINGOORA.XYZ
+            </a>
+            
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="play.html" class="nav-link">Explore</a></li>
+                <li><a href="disclaimer.html" class="nav-link">Disclaimer</a></li>
+                <li><a href="terms.html" class="nav-link">Terms</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Disclaimer Page Content -->
+    <div class="page-content">
+        <div class="container">
+            <h2 class="section-title">Disclaimer</h2>
+            <div class="alert alert-warning">
+                <i class="fas fa-exclamation-circle"></i> <strong>Important Notice:</strong> Please read this disclaimer carefully before using Wingoora.xyz.
+            </div>
+            
+            <div class="content-card">
+                <h3>General Information</h3>
+                <p>Wingoora.xyz is a social entertainment platform designed for users 18 years and older. All content, features, and interactive experiences on our platform are provided solely for entertainment purposes.</p>
+                <p>By accessing and using Wingoora.xyz, you acknowledge and agree that you are at least 18 years of age and that you understand and accept the terms outlined in this disclaimer.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Entertainment Purpose Only</h3>
+                <p>All interactive experiences, rewards, achievements, and virtual items on Wingoora.xyz are provided for entertainment purposes only. These elements have no monetary value and cannot be exchanged, redeemed, or converted into real currency or anything of monetary value.</p>
+                <p>Our platform does not involve any form of gambling, real money betting, or financial transactions. No real money can be deposited, wagered, or won on Wingoora.xyz.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>No Financial Element</h3>
+                <p>Wingoora.xyz operates on a completely free-to-enjoy model. There are no:</p>
+                <ul>
+                    <li>Real money deposits or withdrawals</li>
+                    <li>Financial transactions of any kind</li>
+                    <li>Opportunities to win real money or prizes</li>
+                    <li>In-app purchases or microtransactions</li>
+                </ul>
+                <p>Any references to "credits," "rewards," or similar terms within our platform are purely virtual and exist only within the context of our entertainment experiences.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>User Responsibility</h3>
+                <p>Users of Wingoora.xyz are responsible for:</p>
+                <ul>
+                    <li>Ensuring they meet the minimum age requirement of 18 years</li>
+                    <li>Understanding that all content is for entertainment only</li>
+                    <li>Monitoring their own usage and maintaining healthy entertainment habits</li>
+                    <li>Complying with all applicable laws and regulations in their jurisdiction</li>
+                </ul>
+                <p>If you believe you may be developing problematic entertainment habits, we encourage you to seek help from appropriate support organizations.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Content Changes and Availability</h3>
+                <p>Wingoora.xyz reserves the right to modify, update, or remove any content, features, or experiences on our platform at any time without prior notice. We make no guarantees regarding the continuous availability of any specific content or feature.</p>
+                <p>All virtual items, achievements, and rewards exist only within the platform and have no existence or value outside of Wingoora.xyz.</p>
+            </div>
+
+            <div class="content-card">
+                <h3>Limitation of Liability</h3>
+                <p>To the fullest extent permitted by law, Wingoora.xyz and its affiliates shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses resulting from:</p>
+                <ul>
+                    <li>Your access to or use of or inability to access or use the platform</li>
+                    <li>Any conduct or content of any third party on the platform</li>
+                    <li>Unauthorized access, use, or alteration of your content</li>
+                    <li>Any other matter relating to the platform</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h3>Contact Information</h3>
+                <p>If you have any questions about this disclaimer, please contact us at:</p>
+                <p class="text-center"><strong>Email:</strong> <a href="mailto:support@wingoora.xyz">support@wingoora.xyz</a></p>
+                <p class="text-center mt-3">
+                    <a href="terms.html" class="btn btn-primary">View Terms of Service</a>
+                    <a href="privacy.html" class="btn btn-primary">View Privacy Policy</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>Wingoora.xyz</h3>
+                    <p>Creating meaningful connections through imaginative social entertainment experiences that inspire creativity and joy.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="play.html">Explore</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="mailto:support@wingoora.xyz">Support</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Legal</h3>
+                    <ul class="footer-links">
+                        <li><a href="terms.html">Terms of Service</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="disclaimer.html">Disclaimer</a></li>
+                        <li><a href="#">Responsible Play</a></li>
+                        <li><a href="#">Age Restrictions</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Support</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:support@wingoora.xyz">Help Center</a></li>
+                        <li><a href="mailto:support@wingoora.xyz">Contact Us</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">System Status</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="legal-notice">
+                <p>Entertainment Notice: Wingoora.xyz is intended for users 18 years and older. All content is provided for entertainment purposes only with no financial elements involved. No real currency can be spent or won.</p>
+            </div>
+
+            <div class="responsible-entertainment">
+                <h5>Responsible Entertainment</h5>
+                <div class="responsible-logos">
+                    <a href="https://www.gamblingtherapy.org/" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%23f8f9fa' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%23121212'>Entertainment Therapy</text></svg>" alt="Support for responsible entertainment">
+                    </a>
+                    <a href="https://www.gambleaware.org/" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%23f8f9fa' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%23121212'>PlayAware</text></svg>" alt="Entertainment awareness">
+                    </a>
+                    <a href="https://www.gamstop.co.uk/" target="_blank">
+                        <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='100' height='40' viewBox='0 0 100 40'><rect width='100' height='40' fill='%23f8f9fa' rx='5'/><text x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-size='10' fill='%23121212'>PlayStop</text></svg>" alt="Entertainment control">
+                    </a>
+                </div>
+            </div><br>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Wingoora.xyz Interactive. All rights reserved. | <a href="mailto:support@wingoora.xyz" style="color: var(--accent);">support@wingoora.xyz</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+    </script>
+</body>
+</html>
